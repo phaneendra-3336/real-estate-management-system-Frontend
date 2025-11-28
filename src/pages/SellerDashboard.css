@@ -1,0 +1,424 @@
+.seller-container {
+  display: flex;
+  height: 100vh;
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #0f172a;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  transition: width 0.3s ease;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow: hidden;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar.open {
+  width: 250px;
+}
+
+.sidebar.closed {
+  width: 70px;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+}
+
+.hamburger {
+  font-size: 1.5rem;
+  margin-right: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+.sidebar-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #00df9a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  font-size: 1.3rem;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.sidebar-menu li {
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #d1d5db;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sidebar-menu li:hover {
+  background-color: #1e293b;
+  color: #fff;
+}
+
+.icon {
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+/* Logout Button */
+.logout-btn {
+  background-color: #ef4444;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  padding: 10px;
+  width: 85%;
+  align-self: center;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}
+
+/* Main Content */
+.seller-content {
+  flex: 1;
+  margin-left: 250px;
+  padding: 40px;
+  color: black;
+  transition: margin-left 0.3s ease;
+}
+
+/* when sidebar is closed (sidebar + seller-content are siblings) */
+.sidebar.closed ~ .seller-content {
+  margin-left: 70px;
+}
+
+/* -----------------------------------------------
+   CLEAN, PROFESSIONAL FORM LAYOUT (NO CARDS)
+------------------------------------------------ */
+
+.property-form-container {
+  max-width: 1000px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.07);
+}
+
+.form-grid-2col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px 30px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.2s;
+  background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #6c63ff;
+  background: white;
+}
+
+.image-upload-input {
+  padding: 10px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+/* Submit Button */
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background: #6c63ff;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #5948e2;
+}
+
+/* ----------------- Responsive ----------------- */
+@media(max-width: 768px) {
+  .form-grid-2col {
+    grid-template-columns: 1fr;
+  }
+  .form-group.full-width {
+    grid-column: span 1;
+  }
+}
+
+/* Custom Upload Button Wrapper */
+.custom-upload {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Hide default file input */
+.custom-upload input[type="file"] {
+  display: none;
+}
+
+/* Upload Button */
+.upload-btn {
+  background: white;
+  padding: 10px 18px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+  display: inline-block;
+}
+
+.upload-btn:hover {
+  background: blue;
+}
+
+/* File Name Display */
+.file-name {
+  font-size: 14px;
+  color: #444;
+  font-style: italic;
+}
+
+/* =====================================================
+   MANAGE PROPERTIES – CARD VIEW (ONLY DISPLAY CARDS)
+===================================================== */
+
+.manage-header {
+  margin-bottom: 25px;
+}
+
+.manage-header h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.manage-header p {
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* Grid of cards */
+.properties-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 10px;
+}
+
+/* Single card */
+.property-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.12);
+}
+
+/* Image section */
+.property-image-wrapper {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+}
+
+.property-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Type tag on image */
+.property-tag {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: #10b981;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Text info */
+.property-info {
+  padding: 16px 18px 18px;
+}
+
+.property-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.property-location {
+  margin: 0 0 8px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.property-price {
+  margin: 0 0 4px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #16a34a;
+}
+
+.property-bhk {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Cards responsive */
+@media (max-width: 768px) {
+  .properties-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===========================
+   TOP RIGHT PROFILE ICON
+=========================== */
+
+.seller-topbar {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end; /* push icon to right */
+  align-items: center;
+  margin-bottom: 20px;       /* space before main content */
+}
+
+.seller-topbar-right {
+  display: flex;
+  align-items: center;
+  position: relative;        /* for dropdown */
+}
+
+.seller-profile-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.seller-profile-icon {
+  font-size: 28px;
+}
+
+.seller-profile-name-short {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+/* dropdown below icon, aligned right */
+.seller-profile-dropdown {
+  position: absolute;
+  top: 36px;   /* just below the icon */
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+  padding: 10px 14px;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 20;
+}
+
+.seller-profile-dropdown-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 6px;
+}
+
+.seller-profile-logout-btn {
+  border: none;
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-align: left;
+}
+
+.seller-profile-logout-btn:hover {
+  background-color: #dc2626;
+}
+

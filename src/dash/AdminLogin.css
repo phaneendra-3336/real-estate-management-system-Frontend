@@ -1,0 +1,50 @@
+.admin-login-container {
+  width: 320px;
+  margin: 100px auto;
+  padding: 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  text-align: center;
+  background: #fff;
+}
+
+.admin-login-container input {
+  width: 90%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2f55d4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2f55d4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Make sure the close button isn't stretched by global styles */
+.Toastify__close-button {
+  width: auto;
+  padding: 0;
+  margin-left: 8px;
+  align-self: flex-start; /* helps keep it at top-right inside toast */
+}

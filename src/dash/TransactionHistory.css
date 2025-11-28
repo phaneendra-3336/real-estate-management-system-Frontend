@@ -1,0 +1,121 @@
+/* =============================
+    REMOVE HORIZONTAL SCROLL
+============================= */
+html, body {
+  overflow-x: hidden;
+}
+
+/* =============================
+    PAGE CONTAINER
+============================= */
+.admin-page {
+  padding: 25px 40px;
+  font-family: "Poppins", sans-serif;
+  max-width: 100%;        /* FIX */
+  overflow-x: hidden;     /* FIX */
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+/* =============================
+    SEARCH BOX
+============================= */
+.search-box {
+  width: 300px;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 15px;
+  margin-bottom: 20px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.search-box:focus {
+  border-color: #0b1c39;
+  box-shadow: 0 0 5px rgba(11, 28, 57, 0.2);
+}
+
+/* =============================
+    TABLE WRAPPER CARD
+============================= */
+.table-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  width: 95%;
+  max-width: 100%;        /* FIX */
+  overflow-x: auto;       /* SAFE scroll only inside table */
+}
+
+/* =============================
+    TABLE STYLING
+============================= */
+.styled-table {
+  width: 100%;
+  max-width: 100%;        /* FIX */
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+/* HEADER */
+.styled-table thead tr {
+  background-color: #0b1c39;
+  color: #fff;
+  text-align: left;
+}
+
+.styled-table th {
+  padding: 14px 18px;
+  font-weight: 600;
+}
+
+/* BODY ROWS */
+.styled-table td {
+  padding: 14px 18px;
+  color: #333;
+}
+
+/* Alternating Row Colors */
+.styled-table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.styled-table tbody tr:nth-child(even) {
+  background-color: #f4f6fc;
+}
+
+/* Hover Row Effect */
+.styled-table tbody tr:hover {
+  background-color: #e8efff;
+  transition: 0.2s ease-in-out;
+}
+
+/* =============================
+    RESPONSIVE DESIGN
+============================= */
+@media (max-width: 768px) {
+  .admin-page {
+    padding: 20px;
+  }
+
+  .page-title {
+    font-size: 26px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .styled-table th,
+  .styled-table td {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+}

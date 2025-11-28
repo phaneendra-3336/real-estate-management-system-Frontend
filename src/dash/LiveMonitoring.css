@@ -1,0 +1,88 @@
+/* MAIN PAGE */
+.live-monitoring-page {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(180deg,#0b0f1a 0%, #0f1220 100%);
+  color: #e6eef8;
+  position: relative;
+}
+
+/* PAGE CONTENT */
+.live-monitoring-content {
+  flex-grow: 1;
+  padding: 28px;
+  margin-left: 250px;   /* MATCH SIDEBAR WIDTH */
+  position: relative;
+  z-index: 1;
+}
+
+/* Title */
+.lm-title {
+  font-size: 22px;
+  margin-bottom: 16px;
+  color: #eaf6ff;
+}
+
+/* Card */
+.LM-card {
+  background: rgba(255,255,255,0.03);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+
+/* header */
+.LM-card-header {
+  font-weight: 600;
+  color: #dcefff;
+  margin-bottom: 12px;
+}
+
+/* Chart container */
+.chart-container {
+  background: #1c1f2b;
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+  margin: auto;
+  position: relative;
+  z-index: 2; /* chart stays above content */
+}
+
+/* KPI GRID */
+.LM-grid {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.LM-kpi {
+  flex: 1;
+  background: rgba(255,255,255,0.02);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  color: #d8f8ff;
+  font-weight: 600;
+}
+
+/* Prevent chart canvas from blocking sidebar */
+.canvas-class,
+.chartjs-render-monitor {
+  pointer-events: auto !important;
+  background: transparent !important;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .live-monitoring-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .chart-container {
+    width: 100%;
+  }
+}

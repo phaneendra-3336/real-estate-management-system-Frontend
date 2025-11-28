@@ -1,0 +1,44 @@
+.buyer-container {
+  padding: 20px;
+}
+
+.buyer-container h2 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.search-box {
+  width: 250px;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.buyer-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.buyer-table th,
+.buyer-table td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.buyer-table th {
+  background: #0f172a;
+  color: white;
+}
+
+.buyer-table tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.buyer-table tr:hover {
+  background: #e5e7eb;
+}

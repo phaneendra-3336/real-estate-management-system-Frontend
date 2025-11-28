@@ -1,0 +1,129 @@
+.admin-messages-container {
+  padding: 30px;
+  font-family: "Poppins", sans-serif;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #0d6efd;
+}
+
+/* Table Container */
+.table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+/* Main Table */
+.messages-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+/* Table Headers */
+.messages-table th {
+  background: #0d6efd;
+  color: white;
+  padding: 14px;
+  font-size: 15px;
+  text-align: left;
+}
+
+/* Table Rows */
+.messages-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* Hover Effect */
+.messages-table tr:hover {
+  background: #f1f5ff;
+}
+
+/* Reply Button */
+.reply-btn-table {
+  padding: 6px 14px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.reply-btn-table:hover {
+  background: #094bb3;
+}
+
+/* POPUP */
+.reply-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.reply-popup {
+  width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.25);
+}
+
+.reply-textarea {
+  width: 100%;
+  height: 120px;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid gray;
+  outline: none;
+  font-size: 14px;
+}
+
+.popup-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.send-btn {
+  padding: 8px 14px;
+  background: #198754;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background: #157347;
+}
+
+.cancel-btn {
+  padding: 8px 14px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #5c636a;
+}

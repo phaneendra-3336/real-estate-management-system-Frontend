@@ -1,0 +1,56 @@
+/* ================================
+   GLOBAL – REMOVE SIDE SCROLLING
+================================ */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;      /* ❌ No horizontal scrolling */
+  box-sizing: border-box;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+.hero-section {
+  height: 100vh;
+  background: url("../assets/pro2.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+  width: 100%;             /* ensure no overflow */
+}
+
+/* Dark overlay */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Content inside hero */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 0 20px;         /* prevents overflow on small devices */
+}
+
+/* Button styling */
+.view-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #ff8c00;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background-color: #e67e00;
+}

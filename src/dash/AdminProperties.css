@@ -1,0 +1,183 @@
+.admin-page-container {
+  display: flex;
+  height: 100vh;
+  background-color: #f5f6fa;
+}
+
+.admin-main-content {
+  margin-left: 250px;
+  padding: 30px;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.admin-main-content.closed {
+  margin-left: 80px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  width: 300px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.styled-table thead tr {
+  background-color: #0f172a;
+  color: white;
+  text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 14px;
+  text-align: left;
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
+
+.status-approved {
+  background: #4caf50;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #ffc107;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.status-rejected {
+  background: #f44336;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.filters-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filter-dropdown {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.approve-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.reject-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.status-pending {
+  background: orange;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+
+
+.btn-approve {
+  background-color: #16a34a;
+  color: white;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-reject {
+  background-color: #dc2626;
+  color: white;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.no-action {
+  color: gray;
+  font-weight: bold;
+}
+
+.status-approved {
+  background-color: #16a34a;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.status-rejected {
+  background-color: #dc2626;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.status-pending {
+  background-color: #f59e0b;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+}

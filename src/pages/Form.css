@@ -1,0 +1,141 @@
+/* 🔹 Container Styling */
+.form-container {
+  width: 400px;
+  background: #ffffff;
+  padding: 30px;
+  margin: 15px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🔹 Heading */
+.form-container h2 {
+  margin-bottom: 20px;
+  color: #007bff;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* 🔹 Form Layout */
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* 🔹 Common Wrapper for Inputs */
+.input-wrapper,
+.password-wrapper {
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 🔹 Inputs — Increased Height ONLY for Inputs (NOT Select) */
+.form-container input {
+  width: 100%;
+  padding: 16px 16px;   /* Increased height */
+  height: 45px;         /* Input height boost */
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+/* 🔹 Select — UNCHANGED (Do NOT increase height) */
+.form-container select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+/* 🔹 Focus Effects */
+.form-container input:focus,
+.form-container select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* 🔹 Password Wrapper */
+.password-wrapper input {
+  padding-right: 45px;
+}
+
+/* 🔹 Eye Icon */
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+}
+
+.eye-icon img {
+  width: 22px;
+  height: 22px;
+  opacity: 0.7;
+  transition: 0.2s ease-in-out;
+}
+
+.eye-icon img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* 🔹 Submit Button */
+.form-container button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.form-container button:hover {
+  background: #0056b3;
+}
+
+/* 🔹 Link Styling */
+.link {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* 🔹 Mobile Responsive */
+@media (max-width: 500px) {
+  .form-container {
+    width: 90%;
+    padding: 25px;
+  }
+}
+
+/* ========================= */
+/* 🔹 React-Toastify Styling */
+/* ========================= */
+.Toastify__toast {
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* 🚫 Hide close (×) button */
+.Toastify__close-button {
+  display: none !important;
+}
